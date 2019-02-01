@@ -1,0 +1,14 @@
+Welcome to the MicroControllers wiki!
+
+Deelnemers: Olaf van Wijngaarden, Ruben Woldhuis en Bart van Es.
+
+Hier beschrijven wij de opdrachten die wij moesten maken voor het vak microcontrollers.
+Bij elke opdracht waar iets geprogrammeerd moest worden hebben wij een video gemaakt met een demo.
+
+**Opdracht A1:**
+We hebben een van de borden opgehaald om hiermee het practicum te kunnen doen.
+
+**Opdracht A2:**
+We hebben alle benodigde programma's geïnstalleerd en toen hebben we geprobeerd code op het board te runnen. Dit kregen we eerst niet voor elkaar maar nadat we erachter kwamen dat we de verkeerder versie van BIGAVR hadden gedownload konden we wel het programma uploaden.
+
+![Video A2](Videos/opdrachtA2.mp4)
