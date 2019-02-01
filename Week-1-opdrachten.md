@@ -10,5 +10,4 @@ We hebben een van de borden opgehaald om hiermee het practicum te kunnen doen.
 
 **Opdracht A2:**
 We hebben alle benodigde programma's geïnstalleerd en toen hebben we geprobeerd code op het board te runnen. Dit kregen we eerst niet voor elkaar maar nadat we erachter kwamen dat we de verkeerder versie van BIGAVR hadden gedownload konden we wel het programma uploaden.
-
-![Video opdracht A2](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/opdrachtA2.mp4)
+[Video week 1 opdracht A2](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/opdrachtA2.mp4)
