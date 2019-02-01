@@ -99,4 +99,4 @@ Code:
 
 Video:
 
-[Video week 1 opdracht B7](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/OpdrachtB7.mp4)
+[Video week 1 opdracht B7](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/OpdrachtB7b.mp4)
