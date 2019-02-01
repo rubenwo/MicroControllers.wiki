@@ -13,4 +13,10 @@ We hebben alle benodigde programma's geïnstalleerd en toen hebben we geprobeerd
 
 [Video week 1 opdracht A2](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/opdrachtA2.mp4)
 
-**Opdracht A3:**
+**Opdracht B1:**
+
+
+**Opdracht B2:**
+
+
+`int main(void){DDRD = 0b11111111; while(1){PORTD = 0b1000000;Wait(250);PORTD = 0b0100000;wait(250);}}`
