@@ -1,10 +1,10 @@
-Deel A:
+**Deel A:**
 
-Deel B:
-Opdracht B1
+**Deel B:**
+**Opdracht B1:**
 Wanneer je op PD0 drukt gaat PD5 aan, wanneer je op PD1 drukt gaat PD5 uit. Dit gebeurt door middel van een interrupt.
 
-Opdracht B2
+**Opdracht B2:**
 Wij hebben deze opdracht gemaakt door middel van een variabele op te hogen wanneer er op het knopje wordt gedrukt.
 Dus wanneer er op het knopje wordt gedrukt wordt het lichtje eronder "geselecteerd" en deze wordt dan aangezet.
 
@@ -13,8 +13,9 @@ Code van ISR_INT1 klasse:
 
 Video:
 
+[Video week 2 opdracht B3](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/Week2OpdrachtB2.mp4)
 
-Opdracht B3:
+**Opdracht B3:**
 We hebben de opstelling voor het display segment overgenomen van de powerpoint en deze hebben we ook gebruikt om de letters te implementeren om deze te weergeven.
 we hebben de letters en getallen in een array gedaan zoals hieronder te zien:
 
@@ -30,9 +31,10 @@ Display methode:
 
 Video:
 
+[Video week 2 opdracht B3](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/Week2OpdrachtB3.mp4)
 
 
-Opdracht B4:
+**Opdracht B4:**
 Voor deze opdracht moesten we een effect toevoegen aan de segment display nadat we hadden gekeken naar de link in de opgave hebben we zelf een effect gemaakt.
 
 Code:
@@ -41,4 +43,4 @@ Code:
 
 Video:
 
-
+[Video week 2 opdracht B3](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/Week2OpdrachtB4.mp4)
