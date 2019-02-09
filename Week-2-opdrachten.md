@@ -1,5 +1,6 @@
 **Deel A:**
 Interrupts zorgen ervoor dat je bepaalde subroutines kan uitvoeren wanneer er verschillende events plaats vinden. Interrupts lijken een beetje op blocking en polling. Het combineert ook de beste eigenschappen van de twee. Hierdoor kan je code blijven uitvoeren terwijl het wacht op de interrupt. Interrupts zijn bedoeld om te gebruiken wanneer timing en consistentie belangrijk zijn. Ze zijn ook handig om te reageren op externe apparaten. Je moet niet te veel data in je interrupt stoppen. Hierdoor kan je main loop geen tijd krijgen om te runnen. Ook moet je je interrupt niet te vaak aanroepen.
+
 **Deel B:**
 **Opdracht B1:**
 Wanneer je op PD0 drukt gaat PD5 aan, wanneer je op PD1 drukt gaat PD5 uit. Dit gebeurt door middel van een interrupt.
