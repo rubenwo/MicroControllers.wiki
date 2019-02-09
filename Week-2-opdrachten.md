@@ -14,7 +14,7 @@ Code van ISR_INT1 klasse:
 
 Video:
 
-[Video week 2 opdracht B3](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/Week2OpdrachtB2.mp4)
+[Video week 2 opdracht B2](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/Week2OpdrachtB2.mp4)
 
 **Opdracht B3:**
 We hebben de opstelling voor het display segment overgenomen van de powerpoint en deze hebben we ook gebruikt om de letters te implementeren om deze te weergeven.
@@ -44,4 +44,4 @@ Code:
 
 Video:
 
-[Video week 2 opdracht B3](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/Week2OpdrachtB4.mp4)
+[Video week 2 opdracht B4](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/Week2OpdrachtB4.mp4)
