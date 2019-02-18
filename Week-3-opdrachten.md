@@ -26,6 +26,7 @@ Wanneer de stappen in opdracht 3 gevolgd zijn kan er door middel van D4+D3 schri
 En door middel van D4+D3+D2 aan te zetten en dan te executen kan je alle tekens naar rechts doen.
 
 **Deel B:**
+
 **Opdracht 1:**
 We hebben deze opdracht uitgevoerd door middel van het maken van een lcd.h en een lcd.c.
 Omdat dit meerdere klasses zijn zetten we de code van deze opdracht niet op de wiki gezet maar deze staat wel in repo.
