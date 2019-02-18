@@ -44,6 +44,10 @@ Video:
 Deze opdracht hebben wij gedaan met behulp van het veranderen van de ISR en de pulse pattern.
 Door dit gedaan te hebben knipperde de lichten heel snel achter elkaar.
 
+Nieuwe ISR:
+
+`ISR(TIMER2_COMP_vect){if((++counter) > pulse_pattern[pulse_counter]){PORTD ^= 1;pulse_counter = (pulse_counter+1)%2; counter = 0;}}`
+
 Video:
 
 [Video week 3 opdracht B3](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/Week3Opdracht3.mp4)
