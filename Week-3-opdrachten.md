@@ -38,5 +38,14 @@ Code is te vinden in de repo.
 
 Video:
 
+[Video week 3 opdracht B2](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/Week3Opdracht2.mp4)
+
+**Opdracht 3:**
+Deze opdracht hebben wij gedaan met behulp van het veranderen van de ISR en de pulse pattern.
+Door dit gedaan te hebben knipperde de lichten heel snel achter elkaar.
+
+Video:
+
+[Video week 3 opdracht B3](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/Week3Opdracht3.mp4)
 
 
