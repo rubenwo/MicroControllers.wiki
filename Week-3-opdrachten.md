@@ -25,3 +25,18 @@ In de simulator:
 Wanneer de stappen in opdracht 3 gevolgd zijn kan er door middel van D4+D3 schrijven alle karakters naar links doen.
 En door middel van D4+D3+D2 aan te zetten en dan te executen kan je alle tekens naar rechts doen.
 
+**Deel B:**
+**Opdracht 1:**
+We hebben deze opdracht uitgevoerd door middel van het maken van een lcd.h en een lcd.c.
+Omdat dit meerdere klasses zijn zetten we de code van deze opdracht niet op de wiki gezet maar deze staat wel in repo.
+
+**Opdracht 2:**
+Toen we de methodes hadden gemaakt om de lcd aan te sturen was het weergeven van het aantal klikken niet meer erg ingewikkeld.
+We tellen het aantal klikken door een variabele in de code.
+
+Code is te vinden in de repo.
+
+Video:
+
+
+
