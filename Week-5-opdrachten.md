@@ -11,7 +11,7 @@ b. Wij hebben 2 stukjes code veranderd waardoor dit programma op 4 digits kon sc
 
 c. Zie de code op de repo.
 
-[Video week 5](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/Week5Opdracht1&2.mp4)
+[Video week 5](https://github.com/rubenwo/MicroControllers/blob/develop/Videos/Week5Opdracht1&2.gif)
 
 
 **Opdracht 2**
